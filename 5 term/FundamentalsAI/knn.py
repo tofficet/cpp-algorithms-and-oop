@@ -2,8 +2,6 @@ import numpy as np
 import matplotlib.pyplot as plt
 import random
 
-np.random.seed(42)
-random.seed(42)
 
 n_classes = random.randint(2, 5)
 k = random.randint(3, 7)
