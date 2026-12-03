@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2026.1.11)  7 SEP 2026 22:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2026.1.11)  23 SEP 2026 20:15
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -626,27 +626,27 @@ File: t2acmr.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
 ))
 \openout1 = `coursework.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Info: Redefining \th on input line 43.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 48.
+LaTeX Font Info:    ... okay on input line 48.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 48.
+LaTeX Font Info:    ... okay on input line 48.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 48.
+LaTeX Font Info:    ... okay on input line 48.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 48.
+LaTeX Font Info:    ... okay on input line 48.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 48.
+LaTeX Font Info:    ... okay on input line 48.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 48.
+LaTeX Font Info:    ... okay on input line 48.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 48.
+LaTeX Font Info:    ... okay on input line 48.
+LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 48.
+LaTeX Font Info:    ... okay on input line 48.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 48.
+LaTeX Font Info:    ... okay on input line 48.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 48.
+LaTeX Font Info:    ... okay on input line 48.
+LaTeX Info: Redefining \th on input line 48.
 
 (/usr/local/texlive/2025basic/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
@@ -715,7 +715,7 @@ File: color.cfg 2016/01/02 v1.6 sample color configuration
 Package color Info: Driver file: pdftex.def on input line 149.
 
 (/usr/local/texlive/2025basic/texmf-dist/tex/latex/graphics/mathcolor.ltx))
-Package hyperref Info: Link coloring ON on input line 43.
+Package hyperref Info: Link coloring ON on input line 48.
 
 (./coursework.out) (./coursework.out)
 \@outlinefile=\write3
@@ -726,13 +726,13 @@ Package caption Info: float package is loaded.
 Package caption Info: listings package is loaded.
 Package caption Info: End \AtBeginDocument code.
 \c@lstlisting=\count322
-LaTeX Font Info:    Trying to load font information for U+msa on input line 67.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 74.
 
 
 (/usr/local/texlive/2025basic/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 67.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 74.
 
 
 (/usr/local/texlive/2025basic/texmf-dist/tex/latex/amsfonts/umsb.fd
@@ -749,80 +749,50 @@ r/local/texlive/2025basic/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t2a.enc}
 
 
 
-
-pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
-been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.85 \newpage
-              [1]
-Overfull \hbox (8.0294pt too wide) in paragraph at lines 119--120
+[2]
+Overfull \hbox (8.0294pt too wide) in paragraph at lines 127--128
 []\T2A/cmr/m/n/10 јксиома счЉт-ной ад-ди-тив-но-сти: дл€ лю-бой по-сле-до-ва-те
 ль-но-сти по-пар-но несов-мест-ных со-бы-тий $\OML/cmm/m/it/10 A[]; A[]; [] $
  []
 
 
 
-[2
+[3
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.154 \]
+l.162 \]
         
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.154 \]
+l.162 \]
         ]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.160 \begin{equation}
+l.168 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.160 \begin{equation}
+l.168 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.160 \begin{equation}
+l.168 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.160 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.178 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.178 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.178 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.178 \begin{equation}
+l.168 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
@@ -852,195 +822,145 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.1})
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.193 \begin{equation}
+l.194 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.193 \begin{equation}
+l.194 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.193 \begin{equation}
+l.194 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.193 \begin{equation}
+l.194 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.203 \begin{equation}
+l.201 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.203 \begin{equation}
+l.201 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.203 \begin{equation}
+l.201 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.203 \begin{equation}
+l.201 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.209 \begin{equation}
+l.211 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.209 \begin{equation}
+l.211 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.209 \begin{equation}
+l.211 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.209 \begin{equation}
+l.211 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.213 \begin{equation}
+l.217 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.213 \begin{equation}
+l.217 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.213 \begin{equation}
+l.217 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.213 \begin{equation}
+l.217 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.220 \begin{equation}
+l.221 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.220 \begin{equation}
+l.221 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.220 \begin{equation}
+l.221 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.220 \begin{equation}
-                      
-
-[3]
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.238 \begin{equation}
+l.221 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.238 \begin{equation}
+l.228 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.238 \begin{equation}
+l.228 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.238 \begin{equation}
+l.228 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.275 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.275 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.275 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.275 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.290 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.290 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.290 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.290 \begin{equation}
+l.228 \begin{equation}
                       
 
 [4]
@@ -1048,121 +968,73 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.1})
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.294 \begin{equation}
+l.246 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.294 \begin{equation}
+l.246 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.294 \begin{equation}
+l.246 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.294 \begin{equation}
+l.246 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.309 \begin{equation}
+l.283 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.309 \begin{equation}
+l.283 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.309 \begin{equation}
+l.283 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.309 \begin{equation}
+l.283 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.316 \begin{equation}
+l.298 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.316 \begin{equation}
+l.298 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.316 \begin{equation}
+l.298 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.316 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.324 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.324 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.324 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.324 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.344 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.344 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.344 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.344 \begin{equation}
+l.298 \begin{equation}
                       
 
 [5]
@@ -1170,265 +1042,121 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.1})
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.354 \begin{equation}
+l.302 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.354 \begin{equation}
+l.302 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.354 \begin{equation}
+l.302 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.354 \begin{equation}
+l.302 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.361 \begin{equation}
+l.317 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.361 \begin{equation}
+l.317 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.361 \begin{equation}
+l.317 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.361 \begin{equation}
+l.317 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.369 \begin{equation}
+l.324 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.369 \begin{equation}
+l.324 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.369 \begin{equation}
+l.324 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.369 \begin{equation}
+l.324 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.376 \begin{equation}
+l.332 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.376 \begin{equation}
+l.332 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.376 \begin{equation}
+l.332 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.376 \begin{equation}
+l.332 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.381 \begin{equation}
+l.352 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.381 \begin{equation}
+l.352 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.381 \begin{equation}
+l.352 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.381 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.389 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.389 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.389 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.389 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.393 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.393 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.393 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.393 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.402 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.402 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.402 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.402 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.405 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.405 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.405 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.405 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.414 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.414 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.414 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.414 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.421 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.421 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.421 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.421 \begin{equation}
+l.352 \begin{equation}
                       
 
 [6]
@@ -1436,56 +1164,322 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.1})
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.428 \begin{equation}
+l.362 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.428 \begin{equation}
+l.362 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.428 \begin{equation}
+l.362 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.428 \begin{equation}
+l.362 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.471 \begin{equation}
+l.369 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.471 \begin{equation}
+l.369 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.471 \begin{equation}
+l.369 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.471 \begin{equation}
+l.369 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.377 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.377 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.377 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.377 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.384 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.384 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.384 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.384 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.389 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.389 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.389 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.389 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.397 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.397 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.397 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.397 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.401 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.401 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.401 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.401 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.410 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.410 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.410 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.410 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.413 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.413 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.413 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.413 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.422 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.422 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.422 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.422 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.429 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.429 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.429 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.429 \begin{equation}
                       
 
 [7]
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.436 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.436 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.436 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.436 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.479 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.479 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.479 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.479 \begin{equation}
+                      
 
 [8]
+
+[9]
 LaTeX Font Info:    Trying to load font information for T2A+cmtt on input line 
-502.
+510.
  (/usr/local/texlive/2025basic/texmf-dist/tex/latex/cyrillic/t2acmtt.fd
 File: t2acmtt.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
 )
@@ -1493,223 +1487,223 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.1})
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.535 \begin{equation}
+l.543 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.535 \begin{equation}
+l.543 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.535 \begin{equation}
+l.543 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.535 \begin{equation}
+l.543 \begin{equation}
                       
-
-[9]
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.539 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.539 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.539 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.539 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.544 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.544 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.544 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.544 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.549 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.549 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.549 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.549 \begin{equation}
-                      
-Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
-nput line 565.
-LaTeX Font Info:    Font shape `T2A/cmtt/bx/n' in size <9> not available
-(Font)              Font shape `T2A/cmtt/m/n' tried instead on input line 566.
-
 
 [10]
-<1.png, id=353, 509.905pt x 190.7125pt>
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.547 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.547 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.547 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.547 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.552 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.552 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.552 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.552 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.557 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.557 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.557 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.557 \begin{equation}
+                      
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
+nput line 573.
+LaTeX Font Info:    Font shape `T2A/cmtt/bx/n' in size <9> not available
+(Font)              Font shape `T2A/cmtt/m/n' tried instead on input line 574.
+
+
+[11]
+<1.png, id=354, 509.905pt x 190.7125pt>
 File: 1.png Graphic file (type png)
 <use 1.png>
-Package pdftex.def Info: 1.png  used on input line 594.
+Package pdftex.def Info: 1.png  used on input line 602.
 (pdftex.def)             Requested size: 448.12788pt x 167.61507pt.
 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.622     \begin{equation}
+l.630     \begin{equation}
                           
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.622     \begin{equation}
+l.630     \begin{equation}
                           
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.622     \begin{equation}
+l.630     \begin{equation}
                           
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.622     \begin{equation}
+l.630     \begin{equation}
                           
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.626     \begin{equation}
+l.634     \begin{equation}
                           
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.626     \begin{equation}
+l.634     \begin{equation}
                           
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.626     \begin{equation}
+l.634     \begin{equation}
                           
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.626     \begin{equation}
+l.634     \begin{equation}
                           
 
-[11{/usr/local/texlive/2025basic/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t
+[12{/usr/local/texlive/2025basic/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t
 s1.enc} <./1.png>]
 
-[12]
-<2.png, id=399, 798.985pt x 359.3425pt>
+[13]
+<2.png, id=400, 798.985pt x 359.3425pt>
 File: 2.png Graphic file (type png)
 <use 2.png>
-Package pdftex.def Info: 2.png  used on input line 701.
+Package pdftex.def Info: 2.png  used on input line 709.
 (pdftex.def)             Requested size: 448.12788pt x 201.54845pt.
 
 
-[13 <./2.png>]
+[14 <./2.png>]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.724 \begin{equation}
+l.732 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.724 \begin{equation}
+l.732 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.724 \begin{equation}
+l.732 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.724 \begin{equation}
+l.732 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.729 \begin{equation}
+l.737 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.729 \begin{equation}
+l.737 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.729 \begin{equation}
+l.737 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.729 \begin{equation}
+l.737 \begin{equation}
                       
-Overfull \hbox (44.05664pt too wide) in paragraph at lines 744--745
+Overfull \hbox (44.05664pt too wide) in paragraph at lines 752--753
 []\T2A/cmr/m/n/10 „итаютс€ па-ра-мет-ры из ко-манд-ной стро-ки: $\OML/cmm/m/it/
 10 AM; RM; n$\T2A/cmr/m/n/10 , ре-цепт (спи-сок ко-ли-честв ком-по-нен-тов), $\
 OML/cmm/m/it/10 t[]; t[]; s[]; [] ; s[]$\T2A/cmr/m/n/10 . 
@@ -1717,41 +1711,17 @@ OML/cmm/m/it/10 t[]; t[]; s[]; [] ; s[]$\T2A/cmr/m/n/10 .
 
 
 
-[14]
-
 [15]
-<3.png, id=484, 596.2275pt x 210.7875pt>
+
+[16]
+<3.png, id=485, 596.2275pt x 210.7875pt>
 File: 3.png Graphic file (type png)
 <use 3.png>
-Package pdftex.def Info: 3.png  used on input line 846.
+Package pdftex.def Info: 3.png  used on input line 854.
 (pdftex.def)             Requested size: 448.12788pt x 158.42795pt.
 
 
-[16]
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.865 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.865 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.865 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
-has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.865 \begin{equation}
-                      
+[17]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
@@ -1775,388 +1745,412 @@ has been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.873 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.881 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.881 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.881 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
+has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.881 \begin{equation}
                       
 
-[17 <./3.png>]
-<4.png, id=538, 991.705pt x 645.41125pt>
+[18 <./3.png>]
+<4.png, id=539, 991.705pt x 645.41125pt>
 File: 4.png Graphic file (type png)
 <use 4.png>
-Package pdftex.def Info: 4.png  used on input line 927.
+Package pdftex.def Info: 4.png  used on input line 935.
 (pdftex.def)             Requested size: 448.12788pt x 291.6437pt.
 
 
-[18]
+[19]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.946 \begin{equation}
+l.954 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.946 \begin{equation}
+l.954 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.946 \begin{equation}
+l.954 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.946 \begin{equation}
+l.954 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.955 \begin{equation}
+l.963 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.955 \begin{equation}
+l.963 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.955 \begin{equation}
+l.963 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.955 \begin{equation}
+l.963 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.960 \begin{equation}
+l.968 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.960 \begin{equation}
+l.968 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.960 \begin{equation}
+l.968 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.960 \begin{equation}
+l.968 \begin{equation}
                       
 
-[19 <./4.png>]
-<5.png, id=590, 393.47pt x 395.4775pt>
+[20 <./4.png>]
+<5.png, id=591, 393.47pt x 395.4775pt>
 File: 5.png Graphic file (type png)
 <use 5.png>
-Package pdftex.def Info: 5.png  used on input line 1011.
+Package pdftex.def Info: 5.png  used on input line 1019.
 (pdftex.def)             Requested size: 448.12788pt x 450.41455pt.
 
 
-[20]
+[21]
 
-[21 <./5.png>]
+[22 <./5.png>]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1030 \begin{equation}
+l.1038 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1030 \begin{equation}
+l.1038 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1030 \begin{equation}
+l.1038 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1030 \begin{equation}
+l.1038 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1037 \begin{equation}
+l.1045 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1037 \begin{equation}
+l.1045 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1037 \begin{equation}
+l.1045 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1037 \begin{equation}
+l.1045 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1042 \begin{equation}
+l.1050 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1042 \begin{equation}
+l.1050 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1042 \begin{equation}
+l.1050 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1042 \begin{equation}
+l.1050 \begin{equation}
                        
 
-[22]
-<6.png, id=672, 874.26625pt x 625.33624pt>
+[23]
+<6.png, id=673, 874.26625pt x 625.33624pt>
 File: 6.png Graphic file (type png)
 <use 6.png>
-Package pdftex.def Info: 6.png  used on input line 1131.
+Package pdftex.def Info: 6.png  used on input line 1139.
 (pdftex.def)             Requested size: 448.12788pt x 320.52983pt.
 
 
-[23]
+[24]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1150 \begin{equation}
+l.1158 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1150 \begin{equation}
+l.1158 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1150 \begin{equation}
+l.1158 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1150 \begin{equation}
+l.1158 \begin{equation}
                        
 
-[24 <./6.png>]
-
-[25]
+[25 <./6.png>]
 
 [26]
 
-[27
+[27]
+
+[28
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1332 double 
+l.1340 double 
               empiricalProb = (double)fourthHeadGivenThree / threeHeads;
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1332 double 
+l.1340 double 
               empiricalProb = (double)fourthHeadGivenThree / threeHeads;
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1332 double 
+l.1340 double 
               empiricalProb = (double)fourthHeadGivenThree / threeHeads;
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1332 double 
+l.1340 double 
               empiricalProb = (double)fourthHeadGivenThree / threeHeads;]
-<9.png, id=789, 449.68pt x 170.6375pt>
+<9.png, id=790, 449.68pt x 170.6375pt>
 File: 9.png Graphic file (type png)
 <use 9.png>
-Package pdftex.def Info: 9.png  used on input line 1340.
+Package pdftex.def Info: 9.png  used on input line 1348.
 (pdftex.def)             Requested size: 448.12788pt x 170.05643pt.
 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1359 \begin{equation}
+l.1367 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1359 \begin{equation}
+l.1367 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1359 \begin{equation}
+l.1367 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1359 \begin{equation}
+l.1367 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1371 \begin{equation}
+l.1379 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1371 \begin{equation}
+l.1379 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1371 \begin{equation}
+l.1379 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1371 \begin{equation}
+l.1379 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1376 \begin{equation}
+l.1384 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1376 \begin{equation}
+l.1384 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1376 \begin{equation}
+l.1384 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1376 \begin{equation}
+l.1384 \begin{equation}
                        
 
-[28 <./9.png>]
+[29 <./9.png>]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1381 \begin{equation}
+l.1389 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1381 \begin{equation}
+l.1389 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1381 \begin{equation}
+l.1389 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1381 \begin{equation}
+l.1389 \begin{equation}
                        
 
-[29]
-<10.png, id=848, 431.6125pt x 207.77625pt>
+[30]
+<10.png, id=849, 431.6125pt x 207.77625pt>
 File: 10.png Graphic file (type png)
 <use 10.png>
-Package pdftex.def Info: 10.png  used on input line 1434.
+Package pdftex.def Info: 10.png  used on input line 1442.
 (pdftex.def)             Requested size: 448.12788pt x 215.73344pt.
 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1453 \begin{equation}
+l.1461 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1453 \begin{equation}
+l.1461 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1453 \begin{equation}
+l.1461 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.17})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1453 \begin{equation}
+l.1461 \begin{equation}
                        
 
-[30 <./10.png>]
+[31 <./10.png>]
 
-[31]
-<12.png, id=893, 877.2775pt x 555.07375pt>
+[32]
+<12.png, id=894, 877.2775pt x 555.07375pt>
 File: 12.png Graphic file (type png)
 <use 12.png>
-Package pdftex.def Info: 12.png  used on input line 1536.
+Package pdftex.def Info: 12.png  used on input line 1544.
 (pdftex.def)             Requested size: 448.12788pt x 283.54121pt.
 
 
-[32 <./12.png>]
-Overfull \hbox (21.96935pt too wide) in paragraph at lines 1572--1573
+[33 <./12.png>]
+Overfull \hbox (21.96935pt too wide) in paragraph at lines 1579--1580
 []\T2A/cmr/m/n/10 ќфициальна€ до-ку-мен-та-ци€ Qt 5.15 : [сайт]. ^^V URL: [][]$
 \T2A/cmtt/m/n/10 https : / / doc . qt . io / qt-[]5/$[][] \T2A/cmr/m/n/10 (да-т
 а об-ра-ще-ни€: 11.06.2026). 
@@ -2164,7 +2158,7 @@ Overfull \hbox (21.96935pt too wide) in paragraph at lines 1572--1573
 
 
 
-[33] (./coursework.aux)
+[34] (./coursework.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -2173,8 +2167,8 @@ Package rerunfilecheck Info: File `coursework.out' has not changed.
 (rerunfilecheck)             Checksum: D5CF481B4CE815885BE28743D356D204;9659.
  ) 
 Here is how much of TeX's memory you used:
- 16893 strings out of 474142
- 256327 string characters out of 5742216
+ 16895 strings out of 474142
+ 256341 string characters out of 5742216
  1152789 words of memory out of 5000000
  39094 multiletter control sequences out of 15000+600000
  578331 words of font info for 84 fonts, out of 8000000 for 9000
@@ -2208,10 +2202,10 @@ usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb
 ></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/cm-super/sftt0900.
 pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/cm-super/sftt10
 00.pfb>
-Output written on coursework.pdf (34 pages, 1364132 bytes).
+Output written on coursework.pdf (34 pages, 1364383 bytes).
 PDF statistics:
- 1178 PDF objects out of 1200 (max. 8388607)
- 1060 compressed objects within 11 object streams
- 641 named destinations out of 1000 (max. 500000)
+ 1183 PDF objects out of 1200 (max. 8388607)
+ 1065 compressed objects within 11 object streams
+ 643 named destinations out of 1000 (max. 500000)
  294 words of extra memory for PDF output out of 10000 (max. 10000000)
 
